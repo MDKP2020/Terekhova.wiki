@@ -1,1 +1,1 @@
-Welcome to the Merkulov wiki!
+Welcome to the Terekhova wiki!
