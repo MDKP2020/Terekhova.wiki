@@ -1,2 +1,3 @@
 https://app.dbdesigner.net/designer/schema/0-merkulov[Ссылка на схему]
 
+image::https://user-images.githubusercontent.com/46082850/98169043-fd9a2500-1f04-11eb-8ba1-0b4fc8b2bd0b.png[!]
