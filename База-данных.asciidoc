@@ -1,1 +1,3 @@
-https://app.dbdesigner.net/designer/schema/0-merkulov
+https://app.dbdesigner.net/designer/schema/0-merkulov[Ссылка на схему]
+
+/Users/anastasiakremeneckaa/Desktop/Снимок экрана 2020-11-05 в 1.06.53.png
